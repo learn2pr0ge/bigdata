@@ -83,6 +83,8 @@ jupyter nbconvert --to notebook --execute analysis.ipynb --output analysis_execu
 python analysis.py
 ```
 
+*Презентацию проекта можете найти в файле presentation.pdf*
+
 ## Структура проекта
 
 ```
@@ -90,5 +92,6 @@ bigdata/
 ├── analysis.ipynb        # основной ноутбук с анализом
 ├── metadata.csv          # исходные данные
 ├── requirements.txt      # зависимости окружения
+├── presentation.pdf      # Презентация решения
 ```
 

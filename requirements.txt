@@ -1,0 +1,12 @@
+# Основные библиотеки анализа (PySpark + визуализация)
+pyspark==4.3.0
+py4j==0.10.9.9
+pandas==2.3.3
+pyarrow==26.0.1
+matplotlib==3.11.2
+numpy==2.5.5
+
+# Запуск ноутбука analysis.ipynb (нужно для PyCharm / Jupyter)
+jupyter==1.1.1
+nbconvert==7.18.0
+ipykernel==7.4.0
